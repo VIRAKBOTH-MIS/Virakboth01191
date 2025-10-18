@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org"
+    xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace = "~{base::head}">
+   
+</head>
+
+<body>
+     <!-- Navbar Start -->
+  	<div th:replace="~{base::navbar}"></div>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div th:replace="~{base :: header(text='Success')}"></div>
+    <!-- Page Header End -->
+
+
+    <!-- Success Start -->
+	<div class="container-fluid py-5">
+		<div class="d-flex justify-content-center align-items-center"
+			style="min-height: 80vh;">
+			<div class="card shadow-lg border-0 rounded-3"
+				style="width: 45rem; background-color: #fef6e4;">
+
+				<!-- Success Message at Top -->
+				<div class="card-header text-white text-center"
+					style="background-color: #6c3483; font-weight: bold; font-size: 1.3rem;">
+					Booked Success!</div>
+
+				<div class="card-body">
+					<h4 class="card-title mb-4 text-center"
+						style="color: #d35400; font-weight: bold;">Details</h4>
+					<table class="table table-bordered mb-0"
+						style="font-size: 1.1rem; width: 100%;">
+						<tbody>
+							<tr style="background-color: #fff3e6;">
+								<th style="width: 30%; color: #6c3483; padding: 20px;">Name</th>
+								<td th:text="${booked.name}" style="padding: 20px;"></td>
+							</tr>
+							<tr>
+								<th style="color: #6c3483; padding: 20px;">Phone</th>
+								<td th:text="${booked.phoneNumber}" style="padding: 20px;"></td>
+							</tr>
+							<tr style="background-color: #fff3e6;">
+								<th style="color: #6c3483; padding: 20px;">Email</th>
+								<td th:text="${booked.email}" style="padding: 20px;"></td>
+							</tr>
+							<tr>
+								<th style="color: #6c3483; padding: 20px;">Date</th>
+								<td th:text="${booked.date}" style="padding: 20px;"></td> 
+							</tr>
+							<tr style="background-color: #fff3e6;">
+								<th style="color: #6c3483; padding: 20px;">Time</th>
+								<td th:text="${booked.time}" style="padding: 20px;"></td>
+							</tr>
+							<tr>
+								<th style="color: #6c3483; padding: 20px;">Persons</th>
+								<td th:text="${booked.person}" style="padding: 20px;"></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+    <!-- Success End -->
+	
+
+    <!-- Footer Start -->
+    <div th:replace= "~{base :: footer}"></div>
+    <!-- Footer End -->
+    
+
+
+    <!-- Back to Top -->
+   <div th:replace= "~{base :: script}"></div>
+</body>
+
+</html>
